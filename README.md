@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/shubhratiwary134">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=640&lines=Full-Stack+Developer;React+%7C+Next.js+%7C+TypeScript+%7C+Node.js+%7C+C%23;Microservices+%26+Web+Performance;AI+Agents+%26+MCP+tooling;Open+to+SDE-1+Full-Stack+roles" alt="Typing animation: Full-Stack Developer, React, Next.js, TypeScript, Node.js, C#" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=640&lines=Full-Stack+Developer;React+%7C+Next.js+%7C+TypeScript+%7C+Node.js+%7C+C%23;Microservices+%26+Web+Performance;AI+Agents+%26+MCP+tooling;Open+to+Full-Stack+Engineer+roles" alt="Typing animation: Full-Stack Developer, React, Next.js, TypeScript, Node.js, C#" />
   </a>
 </p>
 
@@ -19,14 +19,14 @@ shubhra@portfolio:~$ whoami
 > Full-Stack Developer | Indore, India
 
 shubhra@portfolio:~$ cat about.txt
-> Previously @ CarTrade Tech (CarWale): React + C# gRPC microservices
+> Currently @ CarTrade Tech (CarWale): React + C# gRPC microservices
 > Cut production JavaScript by 34% | Developer of the Month
 > Built an AI-agent alert-triage system and an MCP server
 
 shubhra@portfolio:~$ cat now.txt
-> Building : Web3 simulators, AI agents, MCP tooling
+> Building : full-stack web apps, AI agents, MCP tooling
 > Shipped  : dex-arb-simulator on npm (1,400+ downloads)
-> Open to  : SDE-1 / Full-Stack Engineer roles
+> Open to  : Full-Stack Engineer roles
 
 shubhra@portfolio:~$ _
 ```
@@ -56,7 +56,6 @@ shubhra@portfolio:~$ _
 | **Frontend** | React, Next.js, Redux Toolkit, Zustand, Tailwind CSS, ShadCN/UI |
 | **Backend & APIs** | Node.js, Express, ASP.NET Core, Flask, REST, gRPC, Microservices |
 | **Databases & Search** | MongoDB, PostgreSQL, MySQL, Elasticsearch |
-| **Web3** | Solidity, Ethers.js, Hardhat |
 | **Testing** | Jest, Mocha + Chai |
 | **DevOps & Cloud** | Docker, AWS (EC2), GitHub Actions, CI/CD |
 | **AI & Performance** | AI agents, Model Context Protocol (MCP), bundle optimization, Core Web Vitals |
@@ -65,14 +64,11 @@ shubhra@portfolio:~$ _
 
 ## 🚀 Featured Projects
 
-### 📦 DEX Arb Simulator: [npm](https://www.npmjs.com/package/dex-arb-simulator) · [Repo](https://github.com/shubhratiwary134/dex_price_fetcher)
-A TypeScript/Node.js CLI that simulates and optimizes cross-DEX arbitrage on a forked Ethereum mainnet, computing break-even points and optimal trade sizes over slippage and gas. **1,400+ npm downloads in its first year.**
-
 ### 🌱 Backyard Farming 2.0: [Live Demo](https://backyard-farming-2-0.vercel.app/) · [Repo](https://github.com/shubhratiwary134/Backyard-Farming-2.0)
 A full-stack MERN app with AI-powered farming simulations to bring sustainable farming to your own backyard. Built with React, Redux Toolkit, Node.js, Express and MongoDB.
 
-### 🐖 ERC-20 Faucet Gamified: [Live Demo](https://erc-20-pig.vercel.app/) · [Repo](https://github.com/shubhratiwary134/ERC-20_PIG)
-An ERC-20 faucet with time-based and access-level controls and a pig-racing game for earning rewards. Built with React and TypeScript.
+### 📦 DEX Arb Simulator: [npm](https://www.npmjs.com/package/dex-arb-simulator) · [Repo](https://github.com/shubhratiwary134/dex_price_fetcher)
+A TypeScript/Node.js CLI published to npm that runs deterministic arbitrage simulations and an optimization engine over slippage and gas variables, structured with SOLID principles and clean architecture. **1,400+ npm downloads in its first year.**
 
 ### 🎨 Multiplayer Whiteboard: [Live Demo](https://multiplayer-whiteboard.vercel.app/) · [Repo](https://github.com/shubhratiwary134/Multiplayer-whiteboard)
 A real-time collaborative drawing app built with React, TypeScript, Zustand and Firebase Realtime Database.
@@ -80,7 +76,7 @@ A real-time collaborative drawing app built with React, TypeScript, Zustand and 
 ---
 
 ## ✍️ Writing
-I write about web performance and Web3 on [Medium](https://medium.com/@shubhratiwary5): image compression and ERC-20 tokens.
+I write about web performance and engineering on [Medium](https://medium.com/@shubhratiwary5).
 
 ## 💡 How I work
 I learn by doing: I jump into hard problems and new tools, then measure the result. Recent example: deduplicating code chunks cut JavaScript by 34% and CDN cost by 6.6%.
